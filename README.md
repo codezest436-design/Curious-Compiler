@@ -29,7 +29,7 @@ I'm interested in exploring how data, technology and business come together to s
 - Developing an interdisciplinary professional portfolio
 
 ## Connect With Me
-- **LinkedIn:** www.linkedin.com/in/manthan-raj-
+- **LinkedIn:** https://www.linkedin.com/in/manthan-raj-/
 - **Portfolio:** https://my-portfolio46-virid.vercel.app/
 - **Location:** Kolkata, India
 
